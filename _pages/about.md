@@ -29,13 +29,15 @@ I am currently a research intern in the Foundation Model Capabilities Department
 
 ## Selected Publications
 
+- 🏆 <span class="conference-tag">ICLR 2027 </span> **Jiahe Guo**, Yanyan Zhao, Xiangran Guo, Yulin Hu, Xingyu Sui, Yingshuo Wang, Weixiang Zhao, Bing Qin. *Concord: Co-Evolving Executors and Guards for Agentic Safety Rapport*. [[paper]](https://openreview.net/forum?id=5EqmkQN9bK)
+
+- 🏆 <span class="conference-tag">NeurIPS 2026 </span> **Jiahe Guo**, Xiangran Guo, Jiaxuan Chen, Weixiang Zhao, Yanyan Zhao, Yutai Hou, Qianchao Wang, Dandan Tu, Bing Qin. *Safety Geometry Collapse in Multimodal LLMs and Adaptive Drift Correction*. [[paper]](https://arxiv.org/abs/2605.18104?)
+
 - 🏆 <span class="conference-tag">ACL 2026 </span><span style="color:red">(Main, Oral)</span>  **Jiahe Guo**, Xiangran Guo, Yulin Hu, Zimo Long, Xingyu Sui, Xuda Zhi, Yongbo Huang, Hao He, Weixiang Zhao, Yanyan Zhao, Bing Qin. *When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents* [[paper]](https://www.arxiv.org/abs/2601.17887) [[repo]](https://github.com/MuyuenLP/PS-Bench)
 
 - 🏆 <span class="conference-tag">NeurIPS 2025 </span><span style="color:red">(🌟Spotlight - Top 3.2% of Submissions)</span>  Weixiang Zhao\*, **Jiahe Guo**\*, Yang Deng, Tongtong Wu, Wenxuan Zhang, Yulin Hu, Xingyu Sui, Yanyan Zhao, Wanxiang Che, Bing Qin, Tat-Seng Chua, Ting Liu. *When Less Language is More: Language-Reasoning Disentanglement Makes LLMs Better Multilingual Reasoners.* [[paper]](https://arxiv.org/pdf/2505.15257) [[repo]](https://github.com/MuyuenLP/Language-Reasoning-Disentangle)
 
 - 🏆 <span class="conference-tag">EMNLP 2025 </span><span style="color:red">(Main, Oral)</span>  Weixiang Zhao\*, **Jiahe Guo**\*, Yulin Hu, Yang Deng, An Zhang, Xingyu Sui, Xinyang Han, Yanyan Zhao, Bing Qin, Tat-Seng Chua, Ting Liu. *AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender.* [[paper]](https://arxiv.org/abs/2504.09466) [[repo]](https://github.com/MuyuenLP/AdaSteer)
-
-- 🏆 <span class="conference-tag">NeurIPS 2026 </span> **Jiahe Guo**, Xiangran Guo, Jiaxuan Chen, Weixiang Zhao, Yanyan Zhao, Yutai Hou, Qianchao Wang, Dandan Tu, Bing Qin. *Safety Geometry Collapse in Multimodal LLMs and Adaptive Drift Correction*. [[paper]](https://arxiv.org/abs/2605.18104?)
 
 - 🏆 <span class="conference-tag">AAAI 2026 </span> Weixiang Zhao\*, Xingyu Sui\*, **Jiahe Guo**\*, Yulin Hu\*, Yang Deng, Yanyan Zhao, Bing Qin, Wanxiang Che, Tat-Seng Chua, Ting Liu. *Trade-offs in Large Reasoning Models: An Empirical Analysis of Deliberative and Adaptive Reasoning over Foundational Capabilities*. [[paper]](https://arxiv.org/pdf/2503.17979) [[repo]](https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM)
 
